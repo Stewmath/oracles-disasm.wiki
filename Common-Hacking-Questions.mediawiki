@@ -32,6 +32,8 @@ Even if you're not using vines, their initial positions can still mess up your s
 
 <code>41 22 16 35 18 53</code>
 
+You will need to start a new game for this change to take effect.
+
 You can also edit these to other values to change the initial positions of the vines (although changing their rooms is more complicated, since most vine behaviour is hardcoded with "map scripts", as ZOLE calls them.)
 
 == How do I handle the Animal Companion regions? ==

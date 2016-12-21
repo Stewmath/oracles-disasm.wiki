@@ -2,24 +2,29 @@ This page will instruct you on how to set up the [https://github.com/Drenn1/ages
 
 __TOC__
 
-= Windows =
-
-== Procedure ==
+== Windows ==
 
 * Download and install [https://www.cygwin.com/ Cygwin] on your computer. Cygwin provides a linux-like environment on Windows.
-* During the installation process, select the following packages:
-** Python2
+* Continue with the default settings in the installer until you reach the "Select Packages" window. If you accidentally went past this, you can run the installer again to select the packages.
+* Select the following packages:
+** Interpreters -> python (NOT python3, although you can install that too)
+** Devel -> cmake
+** Devel -> gcc-core
+** Devel -> git
+** Devel -> make
+* Start up a Cygwin terminal and follow the steps for Linux.
 
 
-= Linux =
+== Linux ==
 
-== Prerequisites ==
+=== Prerequisites ===
 
 * Standard building tools (Bash, Make, gcc)
+* CMake
 * Git
 * Python 2
 
-== Procedure ==
+=== Procedure ===
 
 * Clone this fork of wla-dx and checkout the "labels" branch:
 ```
@@ -27,25 +32,27 @@ git clone https://github.com/Drenn1/wla-dx
 cd wla-dx
 git checkout labels
 ```
-* Compile and install it: (this should install the executables to <code>/usr/local/bin</code>
+* Compile it:
 ```
 cmake .
 make
-sudo make install
 ```
 
-* Continue to the Building section.
-
-= Building =
+* Copy the binaries to somewhere in your <code>PATH</code>:
+```
+cp binaries/* /usr/local/bin/
+```
 
 * Clone the disassembly:
 ```
+cd ~
 git clone https://github.com/Drenn1/ages-disasm
 cd ages-disasm
 ```
+
 * Run <code>make</code>. On a successful build, the final line should look say <code>rom.gbc: OK</code>, indicating that the ROM produced is an exact copy of the US Oracle of Ages rom.
 
-= Configuring =
+== Configuring ==
 
 By default, the disassembly is configured to build a clean ROM by using precompressed assets. This isn't useful if you want to edit graphics or text, for example.
 
@@ -62,3 +69,15 @@ Then, copy <code>fixbuild.sh</code> to your git hooks (this may save some headac
 cp fixbuild.sh .git/hooks/post-checkout
 ```
 You can now run <code>make</code> again to build everything from uncompressed assets. This first build may take a minute or more, depending on your computer's speed.
+
+== What next? ==
+
+Once you have the disassembly working, you can use [https://github.com/drenn1/lynnalab LynnaLab] with it, although it requires an obscene amount of dlls to work on windows.
+
+More likely, you may want to use the disassembly for its ability to edit compressed graphics and text, then insert those changes into a ZOLE-modded rom. See [[Editing Compressed Graphics And Text]].
+
+== Troubleshooting ==
+
+=== When trying to compile ages-disasm, I get an error: <code>PARSE_DEFINES_AND_GET_FINAL_NAME: Error in commandline options</code>. ===
+
+You're using the incorrect version of wla-dx. Make sure you've checked out the "labels" branch before compiling.

@@ -18,7 +18,7 @@ Certain warps cause Link to walk outside of the screen instead of warping him in
 
 In Seasons, this glitch is not known to be exploitable anywhere. However, hacking the Pirate Skull to take him out of the desert demonstrates that the glitch still exists. (Activating a text warp from Horon Village to the Maku Tree takes you to the Lost Woods.)
 
-In Ages, this can be used to trigger a glitch called [Veran Warp](http://zeldaspeedruns.com/ooa/ooatt/veran-warp), which is caused by a lack of bounds checking on the minimap. Its effects are numerous, from giving you extra keys in Jabu-Jabu's belly, to re-locking doors in dungeon 1, to spawning the final boss Veran (where its name came from).
+In Ages, this can be used to trigger a glitch called [Veran Warp](http://zeldaspeedruns.com/ooa/ooatt/veran-warp), which is caused by a lack of bounds checking on the map screen. Its effects are numerous, from giving you extra keys in Jabu-Jabu's belly, to re-locking doors in dungeon 1, to spawning the final boss Veran (where its name came from).
 
 ## Cause
 

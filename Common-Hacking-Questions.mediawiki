@@ -33,3 +33,13 @@ Even if you're not using vines, their initial positions can still mess up your s
 <code>41 22 16 35 18 53</code>
 
 You can also edit these to other values to change the initial positions of the vines (although changing their rooms is more complicated, since most vine behaviour is hardcoded with "map scripts", as ZOLE calls them.)
+
+== How do I handle the Animal Companion regions? ==
+
+For now, I will give instructions on how to disable some of the special code that the Animal region has. It is possible that these instructions can be modified to move the companion regions elsewhere.
+
+The changing animal region makes use of "[https://github.com/Drenn1/ages-disasm/blob/master/data/roomPacks.s Room Packs]" to inform the game that it needs special behaviour. Each room with a room pack value of <code>$7f</code> is treated as a companion region, which may cause unwanted behaviour.
+
+To fix this, change all values of <code>$7f</code> to <code>$01</code>. Do this in a hex editor by going to offset <code>$10770</code> (roughly), and change all of the <code>$7f</code> values you see there. There should be 7 of them, since there are 7 rooms that change depending on the companion.
+
+This solution needs more testing to determine if it really gets rid of all special behaviour in that area.

@@ -9,4 +9,4 @@ Using the disassembly is the only easy way to edit compressed graphics. In addit
 $ tools/insertDataIntoRom.sh <path_to_rom>
 ```
 :: (Note: if you're on Windows, you can access your C drive through the <code>/cygdrive/c</code> folder. Conversely, you can access your cygwin drive through <code>C:\cygwin64</code>. You may want to copy your rom into the ages-disasm folder for convenience.)
-* Your changes should take effect.
+* Your changes should take effect next time you run the ROM.

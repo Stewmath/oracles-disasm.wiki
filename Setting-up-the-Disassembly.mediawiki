@@ -10,6 +10,7 @@ __TOC__
 ** Interpreters -> python (NOT python3, although you can install that too)
 ** Devel -> cmake
 ** Devel -> gcc-core
+** Devel -> gcc-g++
 ** Devel -> git
 ** Devel -> make
 * Start up a Cygwin terminal and follow the steps for Linux.

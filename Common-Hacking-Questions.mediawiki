@@ -6,6 +6,14 @@ __TOC__
 
 = Getting Started =
 
+== Where can I find other Oracles hackers? ==
+
+Ever since the demise of Zeldahacking.net, we congregate at a discord server and irc server. The two servers are linked together with a bot.
+
+Discord invite link: https://discord.gg/Y8zRPCD
+
+IRC Server: irc.caffie.net, Channel: #zole
+
 == What editors are available? ==
 
 ZOLE 4 is the primary editor for Oracle of Ages and Seasons. The latest version is called "ZOLE 4.5 Update 3", which has a nicer interface than Lin's last release of ZOLE 4 and fixes some bugs. (TODO: link)

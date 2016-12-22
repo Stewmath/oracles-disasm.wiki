@@ -59,6 +59,8 @@ The relevant subfunction starts at <code>05:4db3</code>.
 
 == Time warping outside of Wing Dungeon (Ages) ==
 
+[[images/bugs_d2_timewarp.png]]
+
 If you attempt to warp to the present on the screen with the entrance to Wing Dungeon, but then get forced back (due to warping into a wall), the room layout buffer at <code>$cf00</code> becomes corrupted. Side-effects include Link not being able to enter the dungeon, the grass having no effect, the ground being undiggable, and all tiles turning into walls after using the Cane of Somaria on them.
 
 === Cause ===

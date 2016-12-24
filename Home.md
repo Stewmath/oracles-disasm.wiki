@@ -1,1 +1,1 @@
-This wiki is being replaced with http://wiki.zeldahacking.net
+This wiki is being replaced with the [ZeldaHacking Wiki](http://wiki.zeldahacking.net).
